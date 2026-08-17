@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <head>
+    <title>My First Website</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: lightblue;
+            text-align: center;
+            font-family: Arial;
+        }
+            
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 40px;
+        }
+        h2 {
+            margin-top: 30px;
+            font-size: 40px;
+        }
+        img {
+            border-radius: 50%;
+            display: block;
+            margin: 20px auto;
+        }
+        p {
+            font-size: 20px;
+        }
+        img {
+            border-radius: 50%;
+            width: 200px;
+            height: 200px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            background-color: darkblue;
+            color: white;
+            border: 2px solid #333;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;     
+        }
+        button:hover {
+            background-color: #333;
+            transform: scale(1.05) translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+            color: white;
+        }
+        button:active {
+            transform: scale(0.97);
+        }
+        nav {background-color: darkblue;
+            padding: 15px;
+            border-radius: 10px;
+            position: sticky;
+            top: 0;
+            text-align: center;
+            
+        }
+        nav a { color: white;
+                margin: 0 10px;
+                text-decoration: none;
+               font-size: 18px;
+               transition: color 0.3s;
+               font-weight: bold;
+            }
+        nav a:hover { color: #555;
+        }    
+        
+        
+        @media (max-width: 600px) {
+    nav a {
+        margin: 0 5px;
+        font-size: 16px;
+        display: inline-block;
+    }
+
+    p {
+        font-size: 17px;
+    }
+    h1 {
+        font-size: 32px;
+
+    }
+    h2 {
+        font-size: 28px;
+    }
+    }
+    #about {
+        margin-top: 40px;
+        font-size: 40px;
+        text-align: center;
+    }
+    #about-text {
+        max-width: 600px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: white;
+        border-radius: 12px;
+        line-height: 1.6;
+        font-size: 18px; 
+    }    
+    #about + img {
+        display: block;
+        width: 200px;
+        height: 200px;
+        margin: 20px auto;
+        border-radius: 50%;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    }
+    #contact {
+        font-size: 32px;
+        margin-top: 40px;
+        text-align: center;
+    }
+    #contact ~ p {
+        text-align: center;
+        font-size: 18px;
+        margin: 10px auto
+    }
+    #message {
+        margin-top: 15px;
+        font-weight: bold;
+        font-size: 18px;
+        color: green;
+        opacity: 10;
+        transition: opacity 0.5s ease;
+    }
+    img {
+        border-radius: 80%
+    }
+    footer {
+        margin-top: 40px;
+        padding: 15px;
+        background-color: darkblue;
+        color: white;
+        text-align: center;
+    }
+
+    </style>
+</head>
+</head>
+
+<body>
+    <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#contact">Contact Me</a>
+    </nav>        
+            
+    <h1 id="home">welcome to my website</h1>
+    <p>i am learning web development and building my skills one project at a time.</p>
+    <hr>
+    <h2 id="about">About Me</h2>
+    <img src="https://picsum.photos/200" width="200">
+    <p id="about-text">Hi! I'm Arsh. I'm currently learning HTML, CSS and JavaScript. My goal is to become skilled web developer and eventually earn money by building websites for real people and businesses.</p>
+    <h2 id="contact">Contact Me</h2>
+   <p>Email: <a href="mailto:Arshmanav2007@gmail.com">Arshmanav2007@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/im._arsh">@im._arsh</a></p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+
+    <script>
+function showMessage() {
+   document.getElementById("message").textContent = "Thanks for visiting my website! 😊";
+}  
+  
+
+
+</script>
+<footer>
+    <p>© 2026 Arsh | My website</p>
+</footer>
+    
+    
+        
+
+
+    </body>
+</html>
